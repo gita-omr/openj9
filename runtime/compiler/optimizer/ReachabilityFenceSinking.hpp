@@ -47,8 +47,8 @@ namespace TR {
  *        argument out of loops.
  *
  * A reachabilityFence call inside a loop is an opaque call that blocks other loop
- * optimizations, yet it only has to keep its (loop invariant) argument alive up to the
- * point where the loop is left. So, for every natural loop this pass:
+ * optimizations, yet it only has to keep its (loop invariant) argument for the duration
+ * of the loop. For every natural loop, this pass:
  *
  *  1. looks for reachabilityFence calls in the loop,
  *  2. for each of them checks whether the argument is loop invariant (either directly
